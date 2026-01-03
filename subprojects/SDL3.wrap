@@ -1,0 +1,5 @@
+[wrap-git]
+directory = SDL3
+url = https://github.com/libsdl-org/SDL.git
+revision = main
+depth = 1
