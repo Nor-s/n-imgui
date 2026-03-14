@@ -1,0 +1,6 @@
+[submodule "imgui_test_engine"]
+	path = imgui_test_engine
+	url = https://github.com/ocornut/imgui_test_engine.git
+[submodule "ImAnim"]
+	path = ImAnim
+	url = https://github.com/soufianekhiat/ImAnim.git

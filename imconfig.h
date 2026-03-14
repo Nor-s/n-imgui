@@ -14,6 +14,10 @@
 
 #pragma once
 
+#define IMGUI_ENABLE_TEST_ENGINE
+#define IMGUI_TEST_ENGINE_ENABLE_COROUTINE_STDTHREAD_IMPL 1
+#include "imgui_test_engine/imgui_test_engine/imgui_te_imconfig.h"
+
 //---- Define assertion handler. Defaults to calling assert().
 // If your macro uses multiple statements, make sure is enclosed in a 'do { .. } while (0)' block so it can be used as a single statement.
 //#define IM_ASSERT(_EXPR)  MyAssert(_EXPR)
